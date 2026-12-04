@@ -1,0 +1,7 @@
+vosk
+sounddevice
+PyAutoGUI
+tkinter
+json
+os
+queue
